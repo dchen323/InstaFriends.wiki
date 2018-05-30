@@ -23,7 +23,7 @@ IG Clone, an Instagram clone, is a social media platform, which allow users to p
   * A user can follow another user.
   * After following a user, the followed user's pictures will show up on the follower's main feed.
 
-### **7.Searching for users(??)**
-  *Logged in users can search for other users by account name
+### **7.Production README**
 
-### **8.Production README**
+### **Bonus.Searching for users(TBD)**
+  *Logged in users can search for other users by account name
