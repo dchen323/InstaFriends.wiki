@@ -4,10 +4,10 @@ Welcome to the IGClone wiki!
 
 * [MVP List](https://github.com/dchen323/IGClone/wiki/MVP-List)
 
-*[Component Hierarchy with Wireframes](URL_to_wiki)
+* [Component Hierarchy with Wireframes](URL_to_wiki)
 
-*[Sample State](URL_to_wiki)
+* [Sample State](URL_to_wiki)
 
-*[Routes](URL_to_wiki)
+* [Routes](URL_to_wiki)
 
-*[Schema](URL_to_wiki)
+* [Schema](URL_to_wiki)
