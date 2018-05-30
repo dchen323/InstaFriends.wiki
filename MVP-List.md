@@ -25,3 +25,5 @@ IG Clone, an Instagram clone, is a social media platform, which allow users to p
 
 ## **7.Searching for users(??)**
   *Logged in users can search for other users by account name
+
+## **8.Production README**
