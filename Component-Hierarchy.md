@@ -16,7 +16,7 @@
 ![Session Form](https://s22.postimg.cc/6ou9qfgpt/Session_Form_1.png)
 
 
-##Main Page/Photo Feed
+## Main Page/Photo Feed
 
 *Profile Container/ PhotoFeed Container/ SideBar Container
   *PhotoFeedIndex, FollowerIndex, UserIndex, CommentIndex, LikeIndex
@@ -24,7 +24,7 @@
 
 ![Main Page ](https://s20.postimg.cc/h92s9z7bh/Main_Page_2.png)
 
-##User Profile
+## User Profile
 
 *PhotoContainer
   *PhotoIndex
