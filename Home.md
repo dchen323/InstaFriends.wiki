@@ -5,6 +5,6 @@ Welcome to the IGClone wiki!
 * [MVP List](https://github.com/dchen323/IGClone/wiki/MVP-List)
 * [Database Schema](https://github.com/dchen323/IGClone/wiki/Database-Schema)
 * [Routes](URL_to_wiki)
-* [Sample State](URL_to_wiki)
+* [Sample State](https://github.com/dchen323/IGClone/wiki/Sample-State)
 * [Component Hierarchy with Wireframes](https://github.com/dchen323/IGClone/wiki/Component-Hierarchy)
 
