@@ -1,9 +1,9 @@
-## IG Clone Sample State
+== IG Clone Sample State
 
 {
-  entities: {
-    users: {
-      1: {
+  entities: {  
+    users: { 
+      1: {  
         id: 1,
         username: "Dr_ross",
         name: "Ross Geller",
@@ -48,31 +48,31 @@
         author_id: 3,
         picture_id: 7
       },
-       2: {
+      2: {
         id: 2,
         author_id: 8,
         picture_id: 15
       },
-       3: {
+      3: {
         id: 3,
         author_id: 3,
         picture_id: 12
       }
     },
     comments: {
-       1: {
+      1: {
         id: 1,
         author_id: 3,
         picture_id: 7,
         body: "Joey doesn't share food"
       },
-       2: {
+      2: {
         id: 2,
         author_id: 1,
         picture_id: 9,
         body: "Pivot"
       },
-       3: {
+      3: {
         id: 3,
         author_id: 5,
         picture_id: 4,
@@ -88,8 +88,7 @@
     picture_upload: ["Must upload valid file"],
     add_comment: ["Comment cannot be blank"]
   },
-  session: { id: 4 },
-
+  session: { id: 4 }
 }
     
       
