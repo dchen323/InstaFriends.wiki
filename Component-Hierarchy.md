@@ -12,9 +12,11 @@
 
 * SessionFormContainer
   * SessionForm
+  * LoginForm
 
 ![Session Form](https://s22.postimg.cc/6ou9qfgpt/Session_Form_1.png)
 
+![Login Form](https://s20.postimg.cc/q5j2uivil/Login_Form.png)
 
 ## Main Page/Photo Feed
 
@@ -30,7 +32,6 @@
   *PhotoIndex
     *PhotoIndexItems
 
-
-![User Profile](https://s20.postimg.cc/whspo1bd9/User_Profile.png)
+![User Profile](https://s20.postimg.cc/bve3x021p/User_Profile_2.png)
 
     
