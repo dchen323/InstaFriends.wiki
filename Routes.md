@@ -3,10 +3,10 @@
 * /login
 * /signup - main homepage for users not logged in
 * /feed - photo feed, homepage
-* /users/:userId - user profile page
-* /users/:userId/pictures/new - create a new picture to share
-* /users/:userId/pictures/:id - show users picture
-* /users/:userId/pictures/:id/edit - edit picture caption
+* /user/:userId - user profile page
+* /user/:userId/pictures/new - create a new picture to share
+* /user/:userId/pictures/:id - show users picture
+* /user/:userId/pictures/:id/edit - edit picture caption
 
 ##API Endpoints
 
@@ -16,6 +16,7 @@
 * POST /api/users - create a new user
 
 ### pictures
+separate userid/ pictureid?
 * GET /api/pictures - returns all the pictures the user follows
 * GET /api/user/:id/picture/:id - returns the picture information
 * POST /api/pictures - creates a new picture
