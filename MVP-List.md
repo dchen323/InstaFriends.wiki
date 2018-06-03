@@ -5,7 +5,7 @@ InstaFriends, an Instagram clone, is a social media platform, which allow users 
 ### **2.New account creation, login, and demo login(06/05/18, 2 Days)**
   * Users can sign up, log in, and log out.
   * Users can use a demo account to view the site.
-  * Users must be logged in to comment, like, and post pictures
+  * Users must be logged in to use the site.
 
 ### **3.Users can post pictures(06/07/18, 2 Days)**
   * Logged in users can share pictures to their profile pages.
