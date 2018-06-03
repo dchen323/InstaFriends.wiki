@@ -1,4 +1,4 @@
-Welcome to the IGClone wiki!
+Welcome to the InstaFriends!
 
 [Live Link](URL_to_wiki)
 
