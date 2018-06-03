@@ -19,11 +19,11 @@ InstaFriends, an Instagram clone, is a social media platform, which allow users 
   * Logged in users can comment on any picture.
   * The comments will be displayed below the likes ordered by post date.
 
-### **6.Following & Photo Feed(06/10/18, 2 Days)**
+### **6.Following & Photo Feed(06/12/18, 2 Days)**
   * A user can follow another user.
   * After following a user, the followed user's pictures will show up on the follower's main feed.
 
-### **7.Production README**
+### **7.Production README(06/14/18, 0.5 Days)**
 
 ### **Bonus.Searching for users(TBD)**
   *Logged in users can search for other users by account name
