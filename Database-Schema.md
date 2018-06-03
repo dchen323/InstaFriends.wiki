@@ -46,8 +46,3 @@
 |     id      |  integer  | not null, primary key|
 | user_id | integer | not null, indexed, foreign key linking to current user|
 | followed_id | integer | not null, indexed on [:followed_id, :user_id] unique: true, foreign key linking to user followed |
-
-or use inverse of?
-
-
-
