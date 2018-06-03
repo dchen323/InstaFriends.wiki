@@ -20,18 +20,26 @@
 
 ## Main Page/Photo Feed
 
-*Profile Container/ PhotoFeed Container/ SideBar Container
-  *PhotoFeedIndex, FollowerIndex, UserIndex, CommentIndex, LikeIndex
-    *PhotoFeedIndexItem, FollowerIndexItem, CommentIndexItem, LikeIndexItem
+* PhotoFeedContainer/ FollowersContainer, CommentFormContainer,PhotoContainer
+  * PhotoFeed, PhotoIndex, FollowerIndex, CommentIndex, LikeIndex, CommentForm
+    * PhotoIndexItems, FollowerIndexItems, CommentIndexItems, LikeIndexItem
 
-![Main Page ](https://s20.postimg.cc/h92s9z7bh/Main_Page_2.png)
+![Main Page ](https://s20.postimg.cc/jydnu3tn1/Main_Page.png)
 
 ## User Profile
 
-*PhotoContainer
-  *PhotoIndex
-    *PhotoIndexItems
+* UserIndexContainer, PhotoIndexContainer
+  * UserIndex, PhotoIndex
+    * PhotoIndexItems
 
-![User Profile](https://s20.postimg.cc/bve3x021p/User_Profile_2.png)
+![User Profile](https://s20.postimg.cc/w091omkzh/User_Profile_4.png)
+
+## Add Photo
+
+* UserIndexContainer, PhotoIndexContainer
+  * PhotoIndex, CommentIndex, LikeIndex
+    * PhotoIndexItem, CommentIndexItems, LikesIndexItem
+
+![Picture](https://s20.postimg.cc/h4aih24fx/User_Profile_Pic.png)
 
     
