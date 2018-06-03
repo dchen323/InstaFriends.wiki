@@ -1,4 +1,4 @@
-Welcome to the InstaFriends!
+Welcome to the InstaFriends wiki!
 
 [Live Link](URL_to_wiki)
 
