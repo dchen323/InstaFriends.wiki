@@ -11,8 +11,7 @@
 ## Session Form
 
 * SessionFormContainer
-  * SessionForm
-  * LoginForm
+  * SessionForm/LoginForm
 
 ![Session Form](https://s22.postimg.cc/6ou9qfgpt/Session_Form_1.png)
 
@@ -20,7 +19,7 @@
 
 ## Main Page/Photo Feed
 
-* PhotoFeedContainer/ FollowersContainer, CommentFormContainer,PhotoContainer
+* PhotoFeedContainer/ FollowersContainer, CommentFormContainer,PhotoIndexContainer
   * PhotoFeed, PhotoIndex, FollowerIndex, CommentIndex, LikeIndex, CommentForm
     * PhotoIndexItems, FollowerIndexItems, CommentIndexItems, LikeIndexItem
 
