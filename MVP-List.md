@@ -9,7 +9,7 @@ InstaFriends, an Instagram clone, is a social media platform, which allow users 
 
 ### **3.Users can post pictures(06/07/18, 2 Days)**
   * Logged in users can share pictures to their profile pages.
-  * The user who shares the picture can add/edit a body of text describing the picture.
+  * The user who shares the picture can add a body of text describing the picture.
 
 ### **4.Likes(06/09/18,1 Day)**
   * Logged in users can like any picture.
