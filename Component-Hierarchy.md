@@ -19,7 +19,7 @@
 
 ## Main Page/Photo Feed
 
-* PhotoFeedContainer/ FollowersContainer, CommentFormContainer,PhotoIndexContainer
+* PhotoFeedContainer, FollowersContainer, CommentFormContainer,PhotoIndexContainer
   * PhotoFeed, PhotoIndex, FollowerIndex, CommentIndex, LikeIndex, CommentForm
     * PhotoIndexItems, FollowerIndexItems, CommentIndexItems, LikeIndexItem
 
