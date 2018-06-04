@@ -6,7 +6,7 @@
 * /user/:userId - user profile page
 * /user/:userId/pictures/new - create a new picture to share
 * /user/:userId/pictures/:id - show users picture
-* /user/:userId/pictures/:id/edit - edit picture caption
+
 
 ##API Endpoints
 
@@ -20,7 +20,6 @@ separate userid/ pictureid?
 * GET /api/pictures - returns all the pictures the user follows
 * GET /api/user/:id/picture/:id - returns the picture information
 * POST /api/pictures - creates a new picture
-* PATCH /api/picture/:id - edit a picture
 * DELETE /api/picture/:id - delete a picture
 
 ### likes
