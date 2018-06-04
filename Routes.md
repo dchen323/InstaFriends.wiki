@@ -8,7 +8,7 @@
 * /user/:userId/pictures/:id - show users picture
 
 
-##API Endpoints
+## API Endpoints
 
 ### users
 
