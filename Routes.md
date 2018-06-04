@@ -15,6 +15,10 @@
 * GET /api/users/:id - returns the users information
 * POST /api/users - create a new user
 
+### session
+* POST /api/session - logs in the user
+* DELETE /api/session - logs out the user
+
 ### pictures
 separate userid/ pictureid?
 * GET /api/pictures - returns all the pictures the user follows
