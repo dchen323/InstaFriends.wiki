@@ -3,9 +3,8 @@
 * /login
 * /signup - main homepage for users not logged in
 * /feed - photo feed, homepage
-* /user/:userId - user profile page
-* /user/:userId/pictures/new - create a new picture to share
-* /user/:userId/pictures/:id - show users picture
+* /user/:userId - user profile page/renders a modal that allows you to upload picture
+* /user/:userId/pictures/:id - show users picture/renders a modal that allows you to delete/edit picture if you are the poster 
 
 
 ## API Endpoints
@@ -25,6 +24,7 @@
 * GET /api/users/:user_id/pictures/:id - returns the picture information
 * POST /api/pictures - creates a new picture
 * DELETE /api/pictures/:id - delete a picture
+* PATCH /api/pictures/:id - edit a picture caption
 
 ### likes
 
