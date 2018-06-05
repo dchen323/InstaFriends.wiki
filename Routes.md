@@ -20,26 +20,23 @@
 * DELETE /api/session - logs out the user
 
 ### pictures
-separate userid/ pictureid?
+
 * GET /api/pictures - returns all the pictures the user follows
-* GET /api/user/:id/picture/:id - returns the picture information
+* GET /api/users/:user_id/pictures/:id - returns the picture information
 * POST /api/pictures - creates a new picture
-* DELETE /api/picture/:id - delete a picture
+* DELETE /api/pictures/:id - delete a picture
 
 ### likes
 
-* POST /api/picture/:id/likes - likes a like
-* DELETE /api/picture/:id/likes - deletes a like
+* POST /api/pictures/:picture_id/likes - likes a like
+* DELETE /api/pictures/:picture_id/likes - deletes a like
 
 ### follows
 
-* GET /api/user/:id/follows - returns all followed users
-* POST /api/user/:id/follows - follows an user
-* DELETE /api/user/:id/follows -unfollows an user
+* GET /api/users/:user_id/follows - returns all followed users
+* POST /api/users/:user_id/follows - follows an user
+* DELETE /api/users/:user_id/follows -unfollows an user
 
 ### comments
 
-* GET /api/picture/:id/comments - returns the comments for a picture
-* POST /api/picture/:id/comments - posts a comment
-* DELETE /api/picture/:id/comment/:id - deletes a comment
-
+* POST /api/pictures/:picture_id/comments - posts a comment
