@@ -20,8 +20,8 @@
 ## Main Page/Photo Feed
 
 * PhotoFeedContainer, FollowersContainer, CommentFormContainer,PhotoIndexContainer
-  * PhotoFeed, PhotoIndex(can be reused), FollowerIndex, CommentIndex, LikeIndex, CommentForm
-    * PhotoIndexItems, FollowerIndexItems, CommentIndexItems, LikeIndexItem
+  * PhotoFeed, PhotoIndex(can be reused), FollowerIndex, CommentIndex, LikeButton, CommentForm
+    * PhotoIndexItems, FollowerIndexItems, CommentIndexItems
 
 ![Main Page ](https://s20.postimg.cc/jydnu3tn1/Main_Page.png)
 
