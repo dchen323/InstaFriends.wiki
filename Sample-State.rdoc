@@ -13,69 +13,69 @@
           id: 2,
           username: "_rach",
           name: "Rachel Green",
-          img_url: "https://randompicturegenerator/2.jpg"
+          imgUrl: "https://randompicturegenerator/2.jpg"
         },
         3: {
           id: 3,
           username: "drake_ramoray",
           name: "Joey Tribbiani",
-          img_url: "https://randompicturegenerator/3.jpg"
+          imgUrl: "https://randompicturegenerator/3.jpg"
         },
       },
       pictures: {
         1: {
           id: 1,
           caption: "Central Perk",
-          author_id: 7,
-          img_url: "https://randompicturegenerator/4.jpg"
+          authorId: 7,
+          imgUrl: "https://randompicturegenerator/4.jpg"
         },
         2: {
           id: 2,
           caption: "NYC",
-          author_id: 5,
-          img_url: "https://randompicturegenerator/5.jpg"
+          authorId: 5,
+          imgUrl: "https://randompicturegenerator/5.jpg"
         },
         3: {
           id: 3,
           caption: "Ben",
-          author_id: 1,
-          img_url: "https://randompicturegenerator/6.jpg"
+          authorId: 1,
+          imgUrl: "https://randompicturegenerator/6.jpg"
         }
       },
       likes: {
         1: {
           id: 1,
-          author_id: 3,
-          picture_id: 7
+          authorId: 3,
+          pictureId: 7
         },
         2: {
           id: 2,
-          author_id: 8,
-          picture_id: 15
+          authorId: 8,
+          pictureId: 15
         },
         3: {
           id: 3,
-          author_id: 3,
-          picture_id: 12
+          authorId: 3,
+          pictureId: 12
         }
       },
       comments: {
         1: {
           id: 1,
-          author_id: 3,
-          picture_id: 7,
+          authorId: 3,
+          pictureId: 7,
           body: "Joey doesn't share food"
         },
         2: {
           id: 2,
-          author_id: 1,
-          picture_id: 9,
+          authorId: 1,
+          pictureId: 9,
           body: "Pivot"
         },
         3: {
           id: 3,
-          author_id: 5,
-          picture_id: 4,
+          authorId: 5,
+          pictureId: 4,
           body: "Unagi"
         }
       }
