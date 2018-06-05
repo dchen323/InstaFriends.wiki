@@ -85,8 +85,8 @@
     },
     errors: {
       login: ["Incorrect username and/or password"],
-      picture_upload: ["Must upload valid file"],
-      add_comment: ["Comment cannot be blank"]
+      pictureUpload: ["Must upload valid file"],
+      addComment: ["Comment cannot be blank"]
     },
     session: { id: 4 }
   }
