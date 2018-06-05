@@ -7,7 +7,7 @@
           id: 1,
           username: "Dr_ross",
           name: "Ross Geller",
-          img_url: "https://randompicturegenerator/1.jpg"
+          imgUrl: "https://randompicturegenerator/1.jpg"
         },
         2: {
           id: 2,
