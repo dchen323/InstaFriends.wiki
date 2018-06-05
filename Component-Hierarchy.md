@@ -39,6 +39,6 @@
   * PhotoIndex, CommentIndex, LikeButton
     * PhotoIndexItem, CommentIndexItems
 
-![Picture](https://s20.postimg.cc/h4aih24fx/User_Profile_Pic.png)
+![Picture](https://s20.postimg.cc/57f7lent9/User_Profile_Pic.png)
 
     
