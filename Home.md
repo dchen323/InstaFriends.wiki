@@ -1,6 +1,6 @@
 Welcome to the InstaFriends wiki!
 
-[Live Link](URL_to_wiki)
+[Live Link](https://instafriends-.herokuapp.com/#/login)
 
 * [MVP List](https://github.com/dchen323/IGClone/wiki/MVP-List)
 * [Database Schema](https://github.com/dchen323/IGClone/wiki/Database-Schema)
