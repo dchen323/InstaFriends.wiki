@@ -17,7 +17,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 |     id      |  integer  | not null, primary key|
-| author_id | integer | not null, indexed, foreign key linking to user|
+| user_id | integer | not null, indexed, foreign key linking to author|
 | img_url | string | not null |
 | caption | text | |
 
@@ -27,7 +27,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 |     id      |  integer  | not null, primary key|
-| author_id | integer | not null, indexed, foreign key linking to user|
+| user_id | integer | not null, indexed, foreign key linking to author|
 | picture_id | integer |not null, indexed on [:picture_id, :author_id] unique: true, foreign key linking to picture|
 
 ## comments
@@ -35,7 +35,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 |     id      |  integer  | not null, primary key|
-| author_id | integer | not null, indexed, foreign key linking to user|
+| user_id | integer | not null, indexed, foreign key linking to author|
 | picture_id | integer |not null, indexed, foreign key linking to picture|
 | body | text | not null |
 
