@@ -1,6 +1,6 @@
 InstaFriends, an Instagram clone, is a social media platform, which allow users to publicly or privately share pictures with a description of each picture. Users can follow each other and can like and comment on the pictures posted.
 
-### **1.Hosting on Heroku(TBD)**
+### **1.Hosting on Heroku(06/06/18)**
 
 ### **2.New account creation, login, and demo login(06/05/18, 2 Days)**
   * Users can sign up, log in, and log out.
