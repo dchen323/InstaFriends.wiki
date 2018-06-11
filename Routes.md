@@ -28,7 +28,7 @@
 
 ### likes
 
-* POST /api/pictures/:picture_id/likes - likes a like
+* POST /api/pictures/:picture_id/likes - creates a like
 * DELETE /api/pictures/:picture_id/likes - deletes a like
 
 ### follows
