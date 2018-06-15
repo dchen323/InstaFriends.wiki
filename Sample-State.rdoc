@@ -78,15 +78,26 @@
           pictureId: 4,
           body: "Unagi"
         }
+      },
+      commentAuthor: {
+        1: {
+           id: 1,
+           username: dr_ross  
+            }
+      },
+      follows: {
+        1: {
+          id: 1,
+          user_id: 2,
+          followed_id: 1    
+        }         
       }
     },
     ui: {
-      loading: true/false
+      
     },
     errors: {
-      login: ["Incorrect username and/or password"],
-      pictureUpload: ["Must upload valid file"],
-      addComment: ["Comment cannot be blank"]
+      login: ["Incorrect username and/or password"]
     },
     session: { id: 4 }
   }
