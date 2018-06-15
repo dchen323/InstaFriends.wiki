@@ -2,7 +2,7 @@
 
 * /login
 * /signup - main homepage for users not logged in
-* /feed - photo feed, homepage
+* / - photo feed, homepage
 * /user/:userId - user profile page/allows rendering of a modal that allows you to upload picture
 * /user/:userId/pictures/:id - show users picture/ allows rendering of a modal that allows you to delete the picture or edit the caption if author
 
